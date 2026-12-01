@@ -788,7 +788,7 @@ img.mark { border-radius: 50%; display: block; }
 .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 500; color: var(--text2); }
 .nav-links a.on, .nav-links a:hover { color: var(--ink); }
 .nav-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
-.brand-mark { width: 28px; height: 28px; border-radius: 7px; display: block; }
+.brand-mark { width: 30px; height: 30px; border-radius: 8px; display: block; }
 .brand-lg .brand-mark { width: 40px; height: 40px; border-radius: 10px; }
 .halftone { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: .85; }
 .bottle { position: relative; width: min(100%, 520px); aspect-ratio: 1; margin: 0 auto; }
