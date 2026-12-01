@@ -45,7 +45,7 @@ export function DevStrip() {
 
 export function Nav({ right }: { right?: ReactNode }) {
   const path = usePath();
-  const onTrade = path === "/" || path.startsWith("/trade");
+  const onTrade = path.startsWith("/trade");
   const onProofs = path.startsWith("/proofs");
   return (
     <header className="nav">

@@ -10,6 +10,7 @@ import { conn, sendIxs, loadOneClick, createOneClick, connectPhantom, forgetOneC
 import { fmtPx, fmtUsd, short } from "./fmt";
 import { DevStrip, Nav, Footer, usePath } from "./Chrome";
 import { Proofs } from "./Proofs";
+import { Home, EnterDesk } from "./Home";
 import { useHistory } from "./chainData";
 import { ShareSheet, type ShareData } from "./Share";
 import { Tape } from "./Tape";
@@ -268,10 +269,12 @@ function TradeDesk() {
 export function App() {
   const path = usePath();
   const onProofs = path.startsWith("/proofs");
+  const onTrade = path.startsWith("/trade");
+  const enter = <EnterDesk className="btn" />;
   return (
     <>
       <DevStrip />
-      {onProofs ? <><Nav /><Proofs /></> : <TradeDesk />}
+      {onProofs ? <><Nav right={enter} /><Proofs /></> : onTrade ? <TradeDesk /> : <><Nav right={enter} /><Home /></>}
       <Footer />
     </>
   );
