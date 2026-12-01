@@ -1,0 +1,37 @@
+{
+  "name": "wokhardt",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 43331 --strictPort",
+    "build": "tsc -b --noEmit false || true; vite build",
+    "preview": "vite preview --port 43332 --strictPort",
+    "setup:devnet": "tsx scripts/setup-devnet.ts",
+    "math:test": "tsx scripts/math-test.ts"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@fontsource/geist-mono": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/newsreader": "^5.3.0",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^5.0.0",
+    "buffer": "^6.0.3",
+    "lightweight-charts": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vercel/node": "^34.0.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

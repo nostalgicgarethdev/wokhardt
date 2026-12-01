@@ -1,0 +1,18 @@
+{
+  "cluster": "devnet",
+  "leanCommit": "",
+  "percolator": "",
+  "matcher": "",
+  "mint": "",
+  "dex": "",
+  "vault": "",
+  "matcherCtx": "",
+  "lpPortfolio": "",
+  "keeper": "",
+  "oracleAuth": "",
+  "keeperToken": "",
+  "feeVault": "",
+  "markets": {},
+  "params": {},
+  "matcherParams": { "halfSpreadBps": 5, "impactBps": 5, "maxFillQty": 2000 }
+}

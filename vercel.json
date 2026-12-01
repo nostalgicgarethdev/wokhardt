@@ -1,0 +1,29 @@
+{
+  "framework": "vite",
+  "buildCommand": "node build-api.mjs && vite build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install --no-audit --no-fund",
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/trade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/trade/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proofs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proofs/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

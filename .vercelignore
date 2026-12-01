@@ -1,0 +1,9 @@
+node_modules
+.vercel
+.env
+.env.*
+!.env.production
+*.pem
+*keypair*.json
+docs
+scripts

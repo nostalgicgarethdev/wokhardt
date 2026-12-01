@@ -1,0 +1,11 @@
+# False positives only. These are not secrets:
+# - wokhardt.oneclick.v1 is a localStorage key name for an in-browser throwaway signer
+# - the oracleAuth value in src/mainnet.json is a public Solana address on the live Lean program
+title = "Wokhardt"
+
+[allowlist]
+description = "Public identifiers and localStorage key names, not credentials"
+regexes = [
+  '''wokhardt\.oneclick\.v1''',
+  '''GidoyxeAwxEJNFf35QXosmQq8ZPm13csVBRmciAxGw7i''',
+]

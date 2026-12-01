@@ -1,0 +1,64 @@
+{
+  "cluster": "mainnet-beta",
+  "leanCommit": "9431d62",
+  "leanRepo": "https://github.com/aeyakovenko/percolator-lean",
+  "cliRepo": "https://github.com/aeyakovenko/percolator-cli",
+  "bountyPost": "https://x.com/toly/status/2127496047094329744",
+  "flashTradePost": "https://x.com/toly/status/2126420705512444033",
+  "note": "Round 4 Lean program, deployed 2026-11-29 at commit 9431d62 and upgraded in place. BTC and ETH markets are Toly's live mainnet markets on this program. Wokhardt does not custody funds or hold an admin key. PropAMM matcher GVN3LTDV… was retired 2026-11-30; fills go through OracleAmmMatcher.",
+  "percolator": "EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB",
+  "matcher": "D9P5AejHuUh2ztuiGsey4qdBiUnMYwYN3SrGDr1ZAgo7",
+  "oracleAmmMatcher": "D9P5AejHuUh2ztuiGsey4qdBiUnMYwYN3SrGDr1ZAgo7",
+  "adapter": "BTJX41YamU8Y74FCcUGMGbjxwamrc2artBUvViF9Tyoz",
+  "rewardModule": "CH9WNijiS9p6bKfSEgpHXujAJuxUJ29rgynZuZst9Utv",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "dex": "6ogqEo6qbCY5dmjkBQNXntoESE4HDHwKQGnushbPysFn",
+  "vault": "6QpiiVPG5vZxuecBpfanwaJk5n3ppmfn4DHGx4ud8xoU",
+  "matcherCtx": "9Uma1UzFPj3oV1snyR9XqGWs4pCSa36aquQBpwJbDYtJ",
+  "lpPortfolio": "FZ2C2kHZAumbmW4fSTgPbFbYYsHEwGEoBNDzVSW5UUCQ",
+  "feeVault": "2tsVGZWb8J3mZLHP9xHkcGoJyhy3Vu4fQVs7utQEGcu7",
+  "oracleAuth": "GidoyxeAwxEJNFf35QXosmQq8ZPm13csVBRmciAxGw7i",
+  "keeper": "",
+  "admin": "A3Mu2nQdjJXhJkuUDBbF2BdvgDs5KodNE9XsetXNMrCK",
+  "keeperToken": "",
+  "markets": {
+    "BTC": {
+      "address": "4EWHoCLweWAbb1DZ2sUfLRLnL9xvNJEwhnekaV7qthAp",
+      "id": 1,
+      "feedAccount": "C1XxHfxBp4szTSmoqm5FEggjj122fRCK8Bg2eQCNGzig",
+      "feedProgram": "GAtaoDQ8xE3JabMgcJj79PMwQTZLWfp9eZbJ1sTzR2zX",
+      "adapterCfg": "4HR2xFz3Vwkn6dMgycw6bz3AcEqc5oYCBvoSRGssW1Ks",
+      "pythAccount": "GJ2bfPSgXcEBWMfuFXicboWqWf75Xy4dESX36ojBciNV",
+      "pythFeedId": "e62df6c8b4a85fe1a67db44dc12de5db330f7ac66b72dc658afedf0f4a415b43",
+      "insReceipt": "9LzCRhTBJX4dWydKXE9qiXPzn6W6Hu81X1nckj2nvmeJ"
+    },
+    "ETH": {
+      "address": "74R9JRiAPgt1J7Aq9UVS2uhzY8hNds6J5tEjGwqAbB16",
+      "id": 6,
+      "feedAccount": "8AgGz8bZUrNetkJcZajnBFLRvF8Ur2F2kbuYAhgPszzS",
+      "feedProgram": "GAtaoDQ8xE3JabMgcJj79PMwQTZLWfp9eZbJ1sTzR2zX",
+      "adapterCfg": "A1ToqVrH6XD7iosT64CjFRNuowuxfHhaToysa8m7vace",
+      "pythAccount": "6YhCw6hZwkQQ22MtYeXn7zLwGRKqM1AUCTLkSiMpuuA9",
+      "pythFeedId": "ff61491a931112ddf1bd8147cd1b641375f79f5825126d665480874634fd0ace",
+      "insReceipt": "H5pNGMeRz4w6C2xPRUtbyqM7VYfvsakB65H6NQjUZCxF"
+    }
+  },
+  "params": {
+    "exitWindow": 10,
+    "maxStaleness": 9000,
+    "warmupSlots": 0,
+    "imBps": 1000,
+    "mmBps": 600,
+    "liqFeeBps": 50,
+    "tradeFeeBps": 2,
+    "maxMoveBps": 100,
+    "maxInsDrawBps": 2500,
+    "minMm": 0,
+    "maxFrontBps": 0
+  },
+  "matcherParams": {
+    "halfSpreadBps": 5,
+    "impactBps": 5,
+    "maxFillQty": 2000
+  }
+}
