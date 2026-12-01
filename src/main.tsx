@@ -16,5 +16,6 @@ import "@fontsource/newsreader/700-italic.css";
 import React from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
+import "./home.css";
 import { App } from "./ui/App";
 createRoot(document.getElementById("root")!).render(<React.StrictMode><App /></React.StrictMode>);

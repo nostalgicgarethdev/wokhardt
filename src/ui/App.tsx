@@ -8,7 +8,7 @@ import { BottomTabs, shareOf, positionsOf, type PosRow } from "./Positions";
 import { useLive, crankNow, recordFill, clearFill, readBook, writeBook, readActivity, pushActivity } from "./store";
 import { conn, sendIxs, loadOneClick, createOneClick, connectPhantom, forgetOneClick, phantomProvider, explorer, explorerAddr, type Signer } from "./wallet";
 import { fmtPx, fmtUsd, short } from "./fmt";
-import { DevStrip, Nav, Footer, usePath } from "./Chrome";
+import { DevStrip, CAStrip, Nav, Footer, usePath } from "./Chrome";
 import { Proofs } from "./Proofs";
 import { Home, EnterDesk } from "./Home";
 import { useHistory } from "./chainData";
@@ -273,6 +273,7 @@ export function App() {
   const enter = <EnterDesk className="btn" />;
   return (
     <>
+      <CAStrip />
       <DevStrip />
       {onProofs ? <><Nav right={enter} /><Proofs /></> : onTrade ? <TradeDesk /> : <><Nav right={enter} /><Home /></>}
       <Footer />

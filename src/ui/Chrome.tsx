@@ -3,6 +3,7 @@ import { Wordmark } from "./Logo";
 import { CLUSTER_LABEL, explorerAddr, IS_MAINNET } from "../cluster";
 import cfg from "../config";
 import { short } from "./fmt";
+import { OFFICIAL_COIN } from "../coin";
 
 export function usePath() {
   const [path, setPath] = useState(() => location.pathname);
@@ -31,6 +32,27 @@ export function useReveal(_dep?: unknown) {
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, [_dep]);
+}
+
+export function CopyCA({ className = "" }: { className?: string }) {
+  const [done, setDone] = useState(false);
+  if (!OFFICIAL_COIN) return null;
+  return <button type="button" className={`ca-copy ${className}`} onClick={() => { navigator.clipboard?.writeText(OFFICIAL_COIN!.mint); setDone(true); setTimeout(() => setDone(false), 1600); }}>{done ? "Copied" : "Copy"}</button>;
+}
+
+export function CAStrip() {
+  if (!OFFICIAL_COIN) return null;
+  return (
+    <div className="ca-strip">
+      <div className="wrap ca-row">
+        <span className="ca-tick">${OFFICIAL_COIN.symbol}</span>
+        <code className="ca-addr">{OFFICIAL_COIN.mint}</code>
+        <CopyCA />
+        <a className="ca-link" href={OFFICIAL_COIN.pump} target="_blank" rel="noreferrer">pump.fun</a>
+        <span className="ca-na">Not affiliated with pump.fun</span>
+      </div>
+    </div>
+  );
 }
 
 export function DevStrip() {
@@ -68,6 +90,7 @@ export function Footer() {
         <Wordmark large />
         <div className="tag">Flash Trade's feel,<br />on <em>Lean Percolator.</em></div>
         <p className="fine">Every open, close and deposit is a user-signed transaction on Solana {CLUSTER_LABEL.toLowerCase()} against percolator-lean ({cfg.leanCommit}). Program <a href={explorerAddr(cfg.percolator)} target="_blank" rel="noreferrer">{short(cfg.percolator)}</a>. Collateral is real USDC. Wokhardt does not hold keys and does not take a site fee. Formally verified is not the same as audited. Educational and experimental software.</p>
+        {OFFICIAL_COIN && <p className="fine foot-ca">${OFFICIAL_COIN.symbol} CA <code>{OFFICIAL_COIN.mint}</code> <CopyCA /> <a href={OFFICIAL_COIN.pump} target="_blank" rel="noreferrer">pump.fun</a> · <a href={OFFICIAL_COIN.solscan} target="_blank" rel="noreferrer">Solscan</a>. Not affiliated with pump.fun.</p>}
         <div className="bottom">
           <span>Solana mainnet.</span>
           <a href={cfg.leanRepo} target="_blank" rel="noreferrer">percolator-lean</a>

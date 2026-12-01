@@ -7,7 +7,7 @@ import { conn, explorerAddr } from "./wallet";
 import { CFG, SYMBOLS, type Sym } from "../engine/client";
 import { parseMarket, STATUS, LEAN_SOURCE_COMMIT } from "../lean/index";
 import { fmtPx, fmtUsd, short } from "./fmt";
-import "../home.css";
+
 
 const FEATURES = [
   { n: "01", title: "Long or short, with leverage", body: "Pick a side, set a size, slide leverage up to the market's own margin cap. One panel, no ceremony." },
