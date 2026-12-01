@@ -49,7 +49,7 @@ function renderShareCard(d: ShareData): HTMLCanvasElement {
   if (d.entry != null) col(84, "Entry", d.entry.toLocaleString());
   if (d.exit != null) col(340, "Exit", d.exit.toLocaleString());
   if (usd) col(600, "PnL", usd);
-  c.fillStyle = acc; c.font = "600 20px Manrope, sans-serif"; c.fillText("wokhardt.vercel.app", 84, 634);
+  c.fillStyle = acc; c.font = "600 20px Manrope, sans-serif"; c.fillText("wokhardt.click", 84, 634);
   return cnv;
 }
 

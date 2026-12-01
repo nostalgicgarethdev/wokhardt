@@ -61,6 +61,7 @@ export function Home() {
       <section className="lp-hero">
         <HalftoneBg gap={16} />
         <div className="wrap lp-hero-in">
+          <div className="lp-mark"><img src="/w3-hero.webp" width={640} height={640} alt="Wokhardt mark: a painted W inside a brushed ring" /></div>
           <span className={`lp-pill ${anyActive ? "on" : ""}`}><i />{pill}</span>
           <h1 className="lp-h1">
             <span className="ln"><span>Flash Trade's feel,</span></span>
@@ -80,7 +81,7 @@ export function Home() {
         </div>
         <div className="wrap lp-shot-wrap">
           <figure className="lp-shot">
-            <div className="lp-shot-bar"><span /><span /><span /><em>wokhardt.vercel.app/trade</em></div>
+            <div className="lp-shot-bar"><span /><span /><span /><em>wokhardt.click/trade</em></div>
             <a href="/trade" aria-label="Open the desk">
               <img src="/desk-preview.webp" srcSet="/desk-preview-sm.webp 1320w, /desk-preview.webp 2640w" sizes="(max-width: 1240px) 100vw, 1200px" width={2640} height={1512} alt="The Wokhardt trading desk: BTC-PERP chart, long and short toggle, leverage slider and liquidation price" />
             </a>
