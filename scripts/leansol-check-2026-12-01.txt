@@ -1,0 +1,55 @@
+SUMMARY {"slot":476221930,"agave":{"ok":true,"units":14756},"leansol":{"result":"success","units":14756},"sameUnits":true,"sameProgramLogs":true}
+{
+ "slot": 476221930,
+ "instructions": 7,
+ "bytes": 804,
+ "agave": {
+  "err": null,
+  "units": 14756,
+  "logs": 27
+ }
+}
+--- agave logs (tail) ---
+Program EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB success
+Program EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB invoke [1]
+Program D9P5AejHuUh2ztuiGsey4qdBiUnMYwYN3SrGDr1ZAgo7 invoke [2]
+Program D9P5AejHuUh2ztuiGsey4qdBiUnMYwYN3SrGDr1ZAgo7 consumed 1734 of 1391836 compute units
+Program D9P5AejHuUh2ztuiGsey4qdBiUnMYwYN3SrGDr1ZAgo7 success
+Program log: 0x2, 0x100, 0x1, 0xe30408d74, 0xe2cfc6f26
+Program EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB consumed 8855 of 1394099 compute units
+Program EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB success
+--- leansol ---
+transaction  1111111111111111111111111111111111111111111111111111111111111111
+             legacy · 1 signature · 16 accounts
+fee payer    <owner>
+instruction  0: ComputeBudget111111111111111111111111111111 · 0 accounts · 5 bytes
+instruction  1: 11111111111111111111111111111111 · 2 accounts · 103 bytes
+instruction  2: EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB · 3 accounts · 1 bytes
+instruction  3: EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB · 7 accounts · 9 bytes
+instruction  4: EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB · 3 accounts · 2 bytes
+instruction  5: EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB · 3 accounts · 2 bytes
+instruction  6: EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB · 9 accounts · 20 bytes
+result       success
+fee          5,000 lamports
+units        14,756 of 1,400,000
+log          0x4, 0x1e, 0x186a0, 0x186a0, 0x0
+log          0x2, 0x100, 0x1, 0xe30408d74, 0xe2cfc6f26
+account      <owner>  2,010,695,330 →  2,005,082,010 lamports   (changed)
+account      4EWHoCLweWAbb1DZ2sUfLRLnL9xvNJEwhnekaV7qthAp      2,763,520 →      2,763,520 lamports   (changed)
+             data 4d4b54500000000001000000000000005640308ef2a42308cfae5a845416f61b08e1e74d345d9f42755987e489ccccc1… (416 bytes)
+account      6ogqEo6qbCY5dmjkBQNXntoESE4HDHwKQGnushbPysFn      1,706,880 →      1,706,880 lamports   (changed)
+             data 5044455802ff06018653f8eca598e73acddae3ed2b42d61674be30e7c7b77f4b39aa666011fe05e4c6fa7af3bedbad3a… (208 bytes)
+account      6QpiiVPG5vZxuecBpfanwaJk5n3ppmfn4DHGx4ud8xoU      2,039,280 →      2,039,280 lamports   (changed)
+             data c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d615064bfe23aed3f182310fedbf7b51f64… (165 bytes)
+account      74R9JRiAPgt1J7Aq9UVS2uhzY8hNds6J5tEjGwqAbB16      2,763,520 →      2,763,520 lamports   (changed)
+             data 4d4b54500000000006000000000000005640308ef2a42308cfae5a845416f61b08e1e74d345d9f42755987e489ccccc1… (416 bytes)
+account      9Uma1UzFPj3oV1snyR9XqGWs4pCSa36aquQBpwJbDYtJ      9,509,760 →      9,509,760 lamports   (changed)
+             data 4d524554000000005301000000000000748d40300e000000010000000000000000000000000000000000000000000000… (1744 bytes)
+account      BMunKN9Rq4a8HcV5hfUjx5hZSZtYSsBVWuZXjkCzfqF8      1,488,440 →      1,488,440 lamports   (changed)
+             data c6fa7af3bedbad3a3d65f36aabc97431b1bbe4c2d2f6e0e47ca60203452f5d611423cc84978f5e2c40ddf0169eb9f64c… (165 bytes)
+account      <new portfolio>              0 →      5,608,320 lamports   (created)
+             data 50464c4f010000001e00000000000000460e0000000000005640308ef2a42308cfae5a845416f61b08e1e74d345d9f42… (976 bytes)
+             owner EUj4Jj8SY3MpkboazJWLeUMmZjCAwwaUhkAGXZQNfLnB
+account      FZ2C2kHZAumbmW4fSTgPbFbYYsHEwGEoBNDzVSW5UUCQ      5,608,320 →      5,608,320 lamports   (changed)
+             data 50464c4f020000000a00000000000000af1b1601000000005640308ef2a42308cfae5a845416f61b08e1e74d345d9f42… (976 bytes)
+

@@ -155,6 +155,22 @@ export function Proofs() {
         </div>
       </section>
 
+      <section className="sec" id="second-vm">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <h2 className="h2">Checked in a <em>second VM</em></h2>
+            <p>We took a transaction built by this desk's own code and ran it, unsigned and never sent, through two different Solana runtimes: Agave's simulator on a public mainnet RPC, and <a href="https://github.com/MidTermDev/lean-solana-client" target="_blank" rel="noreferrer">leansol</a>, the sBPF virtual machine written in Lean 4 by MidTermDev (MIT). Both read the same mainnet accounts and the deployed program binaries.</p>
+          </div>
+          <div className="vm-grid reveal">
+            <div className="vm-card"><small>Transaction</small><p>A first BTC long: create a portfolio, deposit 0.10 USDC, refresh legs, open against Toly's oracle AMM. 7 instructions.</p></div>
+            <div className="vm-card"><small>Agave simulator</small><b>Success</b><p className="num">14,756 compute units</p></div>
+            <div className="vm-card"><small>leansol (Lean sBPF VM)</small><b>Success</b><p className="num">14,756 compute units</p></div>
+            <div className="vm-card"><small>Match</small><b>Same result, units and program logs</b><p>Slot 476,221,930, 1 Dec 2026, 17:48 SAST.</p></div>
+          </div>
+          <p className="board-foot">What this shows: two independent implementations execute the desk's transaction the same way against real state. What it does not show: that the program is safe, or that leansol is audited. leansol's own README calls it young code. We added a small <code>--rent</code> option to its <code>tx</code> command so it uses mainnet's current rent rate; the script and that patch are in the Wokhardt repo under <code>scripts/</code>.</p>
+        </div>
+      </section>
+
       <section className="sec" id="honest">
         <div className="wrap faq">
           <h2 className="h2-sm">Read this <em>first</em></h2>

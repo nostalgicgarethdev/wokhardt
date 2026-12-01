@@ -1,0 +1,42 @@
+diff --git a/client/RunTx.lean b/client/RunTx.lean
+index 6006227..b61f65d 100644
+--- a/client/RunTx.lean
++++ b/client/RunTx.lean
+@@ -29,6 +29,7 @@ def usage : String :=
+   "  --programs DIR      a directory of programs named ADDRESS.so; those the transaction names are loaded\n" ++
+   "                      (the repository's programs/ holds the stake, config and address table programs)\n" ++
+   "  --slot N            the slot the Clock sysvar reports (default 0)\n" ++
++  "  --rent N            lamports per byte-year in the Rent sysvar, threshold 1.0 (default: the built-in rate)\n" ++
+   "  --no-verify         do not check the signatures\n" ++
+   "  --full              print account data in full\n" ++
+   "\n" ++
+@@ -66,6 +67,7 @@ def main : IO Unit := do
+   let mut slot : UInt64 := 0
+   let mut verify := true
+   let mut full := false
++  let mut rentPerByte : UInt64 := 0
+   let mut i := 3
+   while i < args.size do
+     let a := RunProgram.part args i
+@@ -90,6 +92,10 @@ def main : IO Unit := do
+         match RunProgram.number v with
+         | none => RunProgram.fail "--slot expects a number"
+         | some n => slot := n
++      else if a == "--rent" then
++        match RunProgram.number v with
++        | none => RunProgram.fail "--rent expects a number"
++        | some n => rentPerByte := n
+       else
+         RunProgram.fail s!"unknown option {a}"
+       i := i + 2
+@@ -99,6 +105,10 @@ def main : IO Unit := do
+     RunProgram.fail s!"not a transaction: {if (Base64.decode encoded).size == 0 then "it is not Base64" else tx.error}"
+   let msg := tx.message
+   let mut bank := Bank.create ⟨slot, 0, 0, 0, 0⟩
++  if rentPerByte != 0 then
++    -- the Rent sysvar at the given rate, threshold 1.0, half burned (mainnet's current form)
++    let m := bank.machine
++    bank := { bank with machine := { m with sysvars := { m.sysvars with rent := (Wire.putU64 (Wire.putU64 ByteArray.empty rentPerByte) 0x3FF0000000000000).push 50 } } }
+   for spec in programs do
+     let f := RunProgram.split spec 61
+     if f.size != 2 || (Base58.decode (RunProgram.part f 0)).size != 32 then
